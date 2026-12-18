@@ -14,7 +14,9 @@ Laravel · React · Inertia · MySQL · Pest · GitHub Actions · [Live demo](ht
 ## Tech
 
 **Backend:** Java, Spring Boot, PHP, Laravel, SQL, MySQL, REST APIs, GraphQL
+
 **DevOps:** Jenkins, GitHub Actions, Docker, Groovy, Linux, Bash, Azure
+
 **Frontend:** React, TypeScript, Tailwind CSS
 
 ## Contact
