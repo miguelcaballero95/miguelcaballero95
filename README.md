@@ -8,7 +8,7 @@ Software developer in Hamilton, Ontario, with 5+ years building web applications
 
 ## Tech
 
-**Backend:** Java, Spring Boot, PHP, Laravel, SQL, MySQL, REST APIs, GraphQL
+**Backend:** Java, Spring Boot, PHP, Laravel, C#, ASP.NET, SQL, MySQL, REST APIs, GraphQL
 
 **DevOps:** Jenkins, GitHub Actions, Docker, Groovy, Linux, Bash, Azure
 
